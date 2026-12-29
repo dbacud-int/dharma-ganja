@@ -1,7 +1,7 @@
 
 const prefix='dharma-ganja-pages-'
-const name=prefix+'1798539437719'
-self.oninstall=e=>e.waitUntil(caches.open(name).then(c=>c.addAll(["./","./index.html","./mark.svg","./manifest.webmanifest","./icon-192.png","./icon-512.png","./assets/index-B8jTkc_f.js","./assets/index-Cqk69_LM.css","./assets/inter-latin-wght-normal-CYcOjjCb.woff2","./assets/space-grotesk-latin-wght-normal-DricC6y7.woff2"])).then(()=>self.skipWaiting()))
+const name=prefix+'1798548358401'
+self.oninstall=e=>e.waitUntil(caches.open(name).then(c=>c.addAll(["./","./index.html","./mark.svg","./manifest.webmanifest","./icon-192.png","./icon-512.png","./assets/index-BXXXv267.js","./assets/index-Cqk69_LM.css","./assets/inter-latin-wght-normal-CYcOjjCb.woff2","./assets/space-grotesk-latin-wght-normal-DricC6y7.woff2"])).then(()=>self.skipWaiting()))
 self.onactivate=e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith(prefix)&&k!==name).map(k=>caches.delete(k)))).then(()=>clients.claim()))
 self.onfetch=e=>{
  if(e.request.method!=='GET'||new URL(e.request.url).origin!==self.location.origin)return
